@@ -1,0 +1,16 @@
+{
+  "surface-page": { "$type": "color", "$value": "{colour-neutral-50}" },
+  "surface-card": { "$type": "color", "$value": "{colour-neutral-100}" },
+  "border-default": { "$type": "color", "$value": "{colour-neutral-300}" },
+  "text-primary": { "$type": "color", "$value": "{colour-neutral-900}" },
+  "text-secondary": { "$type": "color", "$value": "{colour-neutral-700}" },
+  "text-disabled": { "$type": "color", "$value": "{colour-neutral-400}" },
+  "space-group-gap": { "$type": "number", "$value": "{space-8}" },
+  "space-section-gap": { "$type": "number", "$value": "{space-24}" },
+  "space-action-gap": { "$type": "number", "$value": "{space-48}" },
+  "type-heading-1": { "$type": "number", "$value": "{ 33px }" },
+  "type-heading-2": { "$type": "number", "$value": "{ 27px}" },
+  "type-heading-3": { "$type": "number", "$value": "{ 21px}" },
+  "type-body": { "$type": "number", "$value": "{ 17px }" },
+  "type-small-body": { "$type": "number", "$value": "{ 14px }" }
+}
